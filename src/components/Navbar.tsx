@@ -19,6 +19,7 @@ export default function Navbar() {
   const LINKS = [
     { label: t.nav.services, href: "/#services" },
     { label: t.nav.work, href: "/#work" },
+    { label: t.nav.packages, href: "/packages" },
     { label: t.nav.process, href: "/#process" },
     { label: t.nav.contact, href: "/#contact" },
   ];

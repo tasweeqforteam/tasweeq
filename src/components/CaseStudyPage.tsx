@@ -5,7 +5,7 @@ import { useMemo } from "react";
 import { ArrowLeft, ArrowRight, ArrowUpRight } from "lucide-react";
 import Link from "next/link";
 import Navbar from "@/components/Navbar";
-import Logo from "@/components/ui/Logo";
+import MiniFooter from "@/components/MiniFooter";
 import { useLanguage } from "@/components/Providers";
 import { useBrief, WHATSAPP } from "@/components/Brief";
 import Flipbook from "@/components/Flipbook";
@@ -278,16 +278,7 @@ export default function CaseStudyPage({ slug }: Props) {
         </section>
 
         {/* ─── Footer mini ─── */}
-        <footer className="border-t border-line bg-paper py-8">
-          <div className="container-editorial flex items-center justify-between">
-            <Link href="/" className="text-ink">
-              <Logo />
-            </Link>
-            <span className="text-xs text-gray-2" dir="ltr">
-              &copy; 2022 TASWEEQ
-            </span>
-          </div>
-        </footer>
+        <MiniFooter />
       </main>
     </>
   );

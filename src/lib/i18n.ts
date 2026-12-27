@@ -1,7 +1,7 @@
 export type Lang = "en" | "ar";
 
 export type Dict = {
-  nav: { services: string; work: string; process: string; insights: string; contact: string };
+  nav: { services: string; work: string; packages: string; process: string; insights: string; contact: string };
   cta: { start: string; growth: string };
   hero: {
     studio: string;
@@ -74,7 +74,7 @@ export type Dict = {
 
 export const translations: Record<Lang, Dict> = {
   en: {
-    nav: { services: "Services", work: "Work", process: "Process", insights: "Insights", contact: "Contact" },
+    nav: { services: "Services", work: "Work", packages: "Packages", process: "Process", insights: "Insights", contact: "Contact" },
     cta: { start: "Start Project", growth: "Start Your Growth System" },
     hero: {
       studio: "001 — Studio",
@@ -215,7 +215,7 @@ export const translations: Record<Lang, Dict> = {
   },
 
   ar: {
-    nav: { services: "الخدمات", work: "الأعمال", process: "المنهجية", insights: "رؤى", contact: "تواصل" },
+    nav: { services: "الخدمات", work: "الأعمال", packages: "الباقات", process: "المنهجية", insights: "رؤى", contact: "تواصل" },
     cta: { start: "ابدأ مشروعك", growth: "ابدأ نظام نموّك" },
     hero: {
       studio: "001 — الاستوديو",

@@ -118,6 +118,9 @@ export default function FinalCTA() {
             </span>
             <div className="flex flex-wrap items-center gap-x-6 gap-y-2 text-xs text-paper/45">
               <span dir="ltr">{t.footer.legal.copyright}</span>
+              <a href="/packages" className="link-reveal hover:text-paper">
+                {t.nav.packages}
+              </a>
               <span className="text-paper/30">{t.footer.legal.privacy}</span>
               <span className="text-paper/30">{t.footer.legal.terms}</span>
               <a href="https://www.instagram.com/tasweeq_agency/" target="_blank" rel="noopener noreferrer" className="link-reveal hover:text-paper">

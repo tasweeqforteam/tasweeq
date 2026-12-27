@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { usePathname } from "next/navigation";
 import { AnimatePresence, motion } from "framer-motion";
 import { ArrowUpRight } from "lucide-react";
 import WhatsAppIcon from "@/components/ui/WhatsAppIcon";
@@ -13,6 +14,7 @@ export default function MobileBar() {
   const { t } = useLanguage();
   const { openBrief } = useBrief();
   const [show, setShow] = useState(false);
+  const hasOwnBar = usePathname() === "/packages"; // that page ships its own sticky CTA
 
   useEffect(() => {
     const onScroll = () => setShow(window.scrollY > window.innerHeight * 0.6);
@@ -23,7 +25,7 @@ export default function MobileBar() {
 
   return (
     <AnimatePresence>
-      {show && (
+      {show && !hasOwnBar && (
         <motion.div
           initial={{ y: 90 }}
           animate={{ y: 0 }}

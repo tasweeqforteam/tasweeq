@@ -1,5 +1,5 @@
 import localFont from "next/font/local";
-import { Inter_Tight } from "next/font/google";
+import { IBM_Plex_Sans_Arabic, Inter_Tight } from "next/font/google";
 
 // Latin typeface — Inter Tight (display + body)
 export const interTight = Inter_Tight({
@@ -10,10 +10,11 @@ export const interTight = Inter_Tight({
 });
 
 // Arabic support — IBM Plex Sans Arabic
-export const plexArabic = localFont({
+export const plexArabic = IBM_Plex_Sans_Arabic({
   variable: "--font-arabic",
+  subsets: ["arabic"],
+  weight: ["400", "500", "600", "700"],
   display: "swap",
-  src: [{ path: "../fonts/IBMPlexSansArabic-Regular.ttf", weight: "400", style: "normal" }],
 });
 
 // Editorial Arabic serif display — thmanyah
